@@ -1,6 +1,6 @@
 # OSS Capstone Project: The Open Source Audit
-**Student Name:** Ayush Katiyar
-**Registration Number:** 24BCE10624
+**Student Name:** Shlok Goyal
+**Registration Number:** 24BCE11276
 **Course:** Open Source Software (OSS)
 **Chosen Software:** Python
 
@@ -15,7 +15,7 @@ This repository contains the technical component of the Open Source Audit capsto
 5. **script5.sh (Manifesto Generator):** An interactive script that generates a personalized Open Source Manifesto.
 
 ## How to Run
-1. Clone the repository: `git clone https://github.com/1012ayush/oss-audit-24BCE10624`
-2. Navigate to the folder: `cd oss-audit-24BCE10624`
+1. Clone the repository: `git clone https://github.com/2312Shlok/oss-audit-24BCE11276`
+2. Navigate to the folder: `cd oss-audit-24BCE11276`
 3. Give execution permissions: `chmod +x *.sh`
 4. Run a script (e.g., Script 1): `./script1.sh`

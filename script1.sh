@@ -1,10 +1,10 @@
 #!/bin/bash
 # Script 1: System Identity Report
-# Author: Ayush Katiyar
+# Author: Shlok Goyal
 # Software Choice: Python
 
 # --- Variables for System Info
-STUDENT_NAME="Ayush Katiyar"
+STUDENT_NAME="Shlok Goyal"
 SOFTWARE="Python"
 KERNEL=$(uname -r)
 USER_NAME=$(whoami)
